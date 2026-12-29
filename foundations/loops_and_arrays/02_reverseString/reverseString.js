@@ -1,5 +1,8 @@
-const reverseString = function() {
-
+const reverseString = function(str) {
+    let strArray = str.split("");
+    return strArray
+        .reverse()
+        .join("");
 };
 
 // Do not edit below this line
